@@ -1,0 +1,86 @@
+SAINTS ROW (2006)   /   STORY MENU v2     / esclade took over ts
+Windows x64  -  XEX Recomp  -  Offline story mode only
+
+Right-click the ZIP, choose Extract All, and open SR1_StoryMenu_v2.exe
+in the new folder. Try this first with the game closed. A menu labeled
+WAITING should stay open. Leave it open while you start the game.
+
+This is a standalone window. You can keep the folder anywhere. No Python,
+DLL, installer or administrator access is needed. The EXE is unsigned.
+Source is included for inspection.
+
+If it closes immediately, double-click Check_Launch.cmd in the same folder.
+It starts the same menu and shows the exit code after it closes. If Windows
+blocks the app, leave protections enabled and report the exact warning.
+
+Before you play
+
+1. Back up your save. Turn off other health, stamina and respect cheats.
+   If installed, move SR1_StoryCheats and SR1_FreeMissions out of mods
+   while the game is closed. They can stop the bars from changing.
+2. Start SaintsRow.exe. Use windowed or borderless mode and load a story
+   save. Stay out of multiplayer and System Link.
+3. Wait for CONNECTED. Choose Set up on any row you want to use.
+   The panel checks each meter once per session. It needs to observe
+   the bar changing. There are no hard-coded game addresses.
+4. Press F8 or click Sample at each prompt. Let each check finish before
+   unpausing. A single match is an estimate. Check the effect on the HUD.
+   If an effect is wrong, press End and reload your backup without saving.
+   Starting setup turns both refill switches off. Re-enable them as needed.
+
+Controls
+
+F5      Toggle health refill
+F6      Toggle stamina refill at normal sprint speed
+F7      Give 10 full respect bars once. Press again for another 10.
+F8      Take the requested setup sample
+Insert  Hide or show this window. Active refills keep working while hidden.
+End     Stop both refills and clear every calibration
+
+These keys are available while the game or the menu has focus. If another
+app has a key reserved, use the visible controls. Click the X to exit.
+
+Health and stamina
+
+Calibrate them separately. For each one, follow the panel through full,
+about 70% left, about 30% left, full, about half, then full again. Pause
+at each stage before pressing F8. For health, take damage in the game.
+For stamina, sprint and then rest. Keep the other meter steady if possible.
+
+Once ready, toggle the row on. The menu repeatedly restores the measured
+value. A lethal hit can still kill you. A small dip can appear on the HUD.
+Turning a toggle off lets that meter change normally.
+
+Respect
+
+Set the current purple multiplier with the minus and plus buttons. Ignore
+partial fill. Press F8 to start. If you already have a full bar, start a
+mission that costs one bar, take a sample, cancel the mission and sample
+after the refund. Avoid all other respect changes during this check.
+
+If the multiplier is zero, use two new spray tags after joining the Saints.
+Take a sample after each one. Keep the same outfit and avoid other gains.
+The menu may ask for another change if it finds matching copies.
+
+After setup, each F7 press adds 20,000 points and keeps your partial bar.
+The menu skips grants that would reach x99 or higher. Wait a second
+between presses. Check the HUD before repeating.
+The game may update the display on the next natural gain. Saving can keep
+the new points. Reset, toggling off and exiting do not remove them.
+
+Troubleshooting
+
+If the menu stays on Waiting, check that exactly one SaintsRow.exe is
+running and that its assets folder is next to it. Use the same normal
+Windows account for both apps. The program checks only this game.
+
+If setup cannot separate several matches, it refuses to write. Retry in
+a quiet area. A build with different meter formats may be unsupported.
+Press End before loading another save, switching sessions or respawning.
+No addresses or snapshots are saved to disk. The menu never modifies
+game files. It reads and changes values in the running game, so it can
+cause a crash or incorrect values. This is experimental. The logic was
+tested in a simulation and has not been verified in a running game.
+
+Optional build from Source with a Windows x64 MinGW-w64 toolchain
+gcc -O2 -std=c11 -mwindows SR1_StoryMenu.c -o SR1_StoryMenu_v2.exe -lgdi32 -luser32
