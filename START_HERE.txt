@@ -1,4 +1,4 @@
-SAINTS ROW (2006)   /   STORY MENU v2     / esclade took over ts
+SAINTS ROW (2006)   /   STORY MENU v2     / eslcade took over ts
 Windows x64  -  XEX Recomp  -  Offline story mode only
 
 Right-click the ZIP, choose Extract All, and open SR1_StoryMenu_v2.exe
